@@ -1,2 +1,2 @@
 # calculator-project
-Simple Python calculator
+Simple Python calculator using Function and loop
